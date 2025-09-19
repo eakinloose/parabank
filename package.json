@@ -1,0 +1,21 @@
+{
+  "name": "parabank",
+  "version": "1.0.0",
+  "description": "banking system for test purpose",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "test"
+  ],
+  "author": "akinloose emmanuel temidayo",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.2.0"
+  },
+  "dependencies": {
+    "cypress-mochawesome-reporter": "^3.8.4",
+    "dotenv": "^17.2.2"
+  }
+}
